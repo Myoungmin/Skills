@@ -9,6 +9,7 @@ Claude Code와 Codex가 함께 쓰는 개인 스킬 모음. 두 도구 모두 �
 | 분류 | 스킬 | 하는 일 |
 |---|---|---|
 | learning | [step-explain](skills/learning/step-explain/SKILL.md) | 코드 · 변경분을 배경부터 작은 범위로, 문제마다 전 · 후를 잇는 이야기로 설명한다. 핵심 줄에 링크를 달고 보내기 전에 링크와 문장을 검증한다 |
+| workflow | [subagent-lead](skills/workflow/subagent-lead/SKILL.md) | 메인 에이전트가 리드가 되어 작업을 서브에이전트에 나눠 맡기고, 보고된 검증 근거로 판정하며 완료까지 조정한다. 인계 메모로 다른 세션에서도 잇는다 |
 
 ## 구조
 
