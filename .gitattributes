@@ -1,0 +1,6 @@
+# Store LF and check out LF. cmd.exe needs CRLF.
+* text=auto eol=lf
+*.cmd text eol=crlf
+*.png binary
+*.jpg binary
+*.gif binary
